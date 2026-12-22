@@ -1,0 +1,4 @@
+# Tests use only Python's standard library.
+# Optional, if installing a local Spark/Delta environment:
+# pyspark
+# delta-spark

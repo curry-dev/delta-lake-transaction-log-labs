@@ -1,0 +1,2 @@
+order_id,customer_id,order_date,amount,status,updated_at,channel
+1006,C05,2026-01-05,75.00,PLACED,2026-01-05T09:00:00,WEB
